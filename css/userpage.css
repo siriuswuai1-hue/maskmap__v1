@@ -1,0 +1,312 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap');
+
+/* ================================
+   🌿 Nature Green Theme Palette
+   ================================ */
+:root {
+    /* --- 基本色調 --- */
+    --color01: #a8d5ba;
+    /* 淺草綠，上方條帶 */
+    --color02: #81b29a;
+    /* 次綠，輔助框色 */
+    --color03: #52796f;
+    /* 深綠，陰影用 */
+    --color04: #cad2c5;
+    /* 淺灰綠背景 */
+    --color10: #e8f3e8;
+    /* 頁面背景（header底） */
+    --color11: #6b8e23;
+    /* 橄欖綠（底部條帶） */
+    --color12: #a3b18a;
+    /* 按鈕 hover 底色 */
+    --color13: #3a5a40;
+    /* 暗綠陰影 */
+    --color15: #9acd32;
+    /* 明亮草綠按鈕 */
+    --bgcolor02: #f4f8f2;
+    /* 卡片背景 */
+
+    /* --- 文字 --- */
+    --textcolor01: #1a3c34;
+    /* 深墨綠 */
+    --textcolor02: #ffffff;
+    /* 白色亮字 */
+}
+
+/* ================================
+   🪴 基本結構
+   ================================ */
+
+body {
+    background-color: var(--color10);
+    color: var(--textcolor01);
+    font-family: "Zen Maru Gothic", sans-serif;
+}
+
+/* Header 背景上下條 */
+.header {
+    background-color: var(--color10);
+}
+
+.box01 {
+    background-color: var(--color01);
+}
+
+.box04 {
+    background-color: var(--color11);
+}
+
+/* ================================
+   🧍 使用者資訊區塊
+   ================================ */
+
+.userbox {
+    background-color: #000;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 5px 5px 10px 2px rgba(58, 90, 64, 0.6);
+    border-radius: 10px;
+}
+
+.userbox:hover {
+    transform: rotate(360deg);
+    transition: transform 1s ease;
+}
+
+.usertext {
+    background-color: rgba(50, 80, 60, 0.45);
+    color: var(--textcolor02);
+    text-shadow: 1px 1px 3px #000;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+.usertext p {
+    color: var(--textcolor02);
+}
+
+/* ================================
+   🪴 卡片設計
+   ================================ */
+
+.card-container {
+    text-align: center;
+    padding: 20px 0;
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.card {
+    float: left;
+    width: 22%;
+    padding: 5px;
+    margin: 2px;
+    background-color: var(--bgcolor02);
+    border-radius: 15px;
+    box-shadow: 2px 2px 8px rgba(90, 110, 90, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 4px 12px rgba(58, 90, 64, 0.5);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    border: 3px solid var(--color01);
+}
+
+.card h3 {
+    margin-top: 8px;
+    color: var(--textcolor01);
+}
+
+.card p {
+    margin: 2px;
+    background-color: #f5f9f4;
+    color: var(--textcolor01);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* ================================
+   🌿 按鈕設計
+   ================================ */
+
+.card-container a {
+    display: block;
+    width: 160px;
+    height: 45px;
+    background-color: var(--color15);
+    color: var(--textcolor01);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 45px;
+    margin: 12px auto 0;
+    border-radius: 15px;
+    text-decoration: none;
+    box-shadow: 2px 2px 5px rgba(58, 90, 64, 0.4);
+    transition: all 0.3s ease;
+}
+
+.card-container a:hover {
+    background-color: var(--color11);
+    color: var(--textcolor02);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(58, 90, 64, 0.6);
+    letter-spacing: 1px;
+}
+
+/* ================================
+   🌾 頁尾 Footer
+   ================================ */
+
+.footer {
+    background-color: var(--color03);
+    color: var(--textcolor02);
+    text-align: center;
+    padding: 10px;
+    border-top: 3px solid var(--color11);
+    letter-spacing: 1px;
+}
+
+a,
+h3,
+p {
+    transition: all 0.3s ease;
+}
+
+.fw-100 {
+    font-weight: 100;
+}
+
+.fw-200 {
+    font-weight: 200;
+}
+
+.fw-300 {
+    font-weight: 300;
+}
+
+.fw-400 {
+    font-weight: 400;
+}
+
+.fw-500 {
+    font-weight: 500;
+}
+
+.fw-600 {
+    font-weight: 600;
+}
+
+.fw-700 {
+    font-weight: 700;
+}
+
+.fw-800 {
+    font-weight: 800;
+}
+
+.fw-900 {
+    font-weight: 900;
+}
+
+/* roller 相關應用 */
+/* 上 */
+.roller-box-t {
+    position: relative;
+    overflow: hidden;
+}
+
+.roller-box-t .roller {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(141, 219, 67, 0.5);
+    transform: translateY(-100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.roller-box-t:hover .roller {
+    transform: translate(0);
+    transition: transform 1s;
+}
+
+/* 下 */
+.roller-box-b {
+    position: relative;
+    overflow: hidden;
+}
+
+.roller-box-b .roller {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(141, 219, 67, 0.5);
+    transform: translateY(100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.roller-box-b:hover .roller {
+    transform: translate(0);
+    transition: transform 1s;
+}
+
+/* 左 */
+.roller-box-l {
+    position: relative;
+    overflow: hidden;
+}
+
+.roller-box-l .roller {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(141, 219, 67, 0.5);
+    transform: translateX(-100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.roller-box-l:hover .roller {
+    transform: translate(0);
+    transition: transform 1s;
+}
+
+/* 右 */
+.roller-box-r {
+    position: relative;
+    overflow: hidden;
+}
+
+.roller-box-r .roller {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(141, 219, 67, 0.5);
+    transform: translateX(100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.roller-box-r:hover .roller {
+    transform: translate(0);
+    transition: transform 1s;
+}

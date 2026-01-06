@@ -1,0 +1,153 @@
+        .header {
+            height: 100vh;
+            background-color: var(--color10);
+            position: relative;
+        }
+
+        .box01 {
+            width: 100%;
+            height: 150px;
+            background-color: var(--color01);
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        /* .box02 {
+            width: 150px;
+            height: 150px;
+            background-color: var(--color02);
+            position: absolute;
+            top: 0;
+            right: 0;
+        }
+
+        .box03 {
+            width: 150px;
+            height: 150px;
+            background-color: var(--color03);
+            position: absolute;
+            bottom: 0;
+            left: 0;
+        } */
+
+        .box04 {
+            width: 100%;
+            height: 150px;
+            background-color: var(--color11);
+            position: absolute;
+            bottom: 0;
+            right: 0;
+        }
+
+        .userbox {
+            position: absolute;
+            top: 75px;
+            bottom: 75px;
+            left: 75px;
+            right: 75px;
+            background-color: #000000;
+            background-image: url(images/person07.jpg);
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: 100%, cover;
+            box-shadow: 5px 5px 10px 2px var(--color13);
+        }
+
+        .userbox:hover {
+            transform: rotate(360deg);
+            transition: transform 1s;
+        }
+
+        .usertext {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%);
+            text-align: center;
+            background-color: rgba(0, 0, 0, 0.3);
+            color: var(--textcolor01);
+        }
+
+        .usertext:hover {
+            transform: scale(2) translate(-25%);
+            transition: transform 1s;
+            z-index: 999;
+        }
+
+        .usertext p {
+            color: var(--textcolor01);
+        }
+
+        .card-container p {
+            text-align: left;
+            display: block;
+            height: 70px;
+        }
+
+        .card-container a:hover {
+            color: var(--textcolor02);
+            background-color: var(--color12);
+        }
+
+        .card-container {
+            text-align: center;
+            padding: 20px 0;
+            overflow: hidden;
+        }
+
+        .card-container a {
+            /* background-color: var(--color04); */
+            display: block;
+            width: 160px;
+            height: 45px;
+            background-color: var(--color15);
+            margin: 12px auto 0 auto;
+            color: var(--textcolor01);
+            text-decoration: none;
+            /* 去底線 */
+            font-size: 24px;
+            line-height: 45px;
+            /* 垂直置中 */
+            box-shadow: 2px 2px 5px 2px var(--color13);
+            border-radius: 15px;
+            cursor: grab;
+            /* 手掌 */
+            transition: all 0.3s ease;
+        }
+
+        .card {
+            float: left;
+            width: 22%;
+            padding: 5px;
+            margin: 2px;
+            /* border: 10px;
+            border-color: blue; */
+            align-items: center;
+            background-color: var(--bgcolor02);
+        }
+
+        .card-last {
+            margin-right: 0;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 20px;
+            border: 3px solid var(--color01);
+        }
+        .card h3{
+            margin-top: 5px;
+        }
+        .card p {
+            width: 100%;
+            /* padding: 5px; */
+            margin: 2px;
+            display: block;
+            background-color:antiquewhite;
+        }
+
+        .footer {
+            height: 48px;
+            margin-top: 15px;
+        }
